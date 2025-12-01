@@ -1,0 +1,235 @@
+
+/* ============== LOGIN PAGE CSS PREMIUM ============== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+}
+
+.login-wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('img/bg/login-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(6px);
+    background: rgba(0,0,0,0.45);
+}
+
+.login-card {
+    position: relative;
+    width: 380px;
+    padding: 40px 35px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 0 28px rgba(255,215,0,0.25);
+    text-align: center;
+    animation: fadeUp 0.7s ease-out;
+}
+
+.login-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.login-sub {
+    color: #e6e6e6;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.input-field {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-field input {
+    width: 250px;
+    padding: 12px 15px 12px 42px;
+    background: rgba(255,255,255,0.18);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #fdd703, #c9a600);
+    border-radius: 14px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* ============================= */
+/*      LOGIN PAGE RESPONSIVE    */
+/* ============================= */
+
+/* Default Laptop/Desktop (≥1024px) */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.login-card {
+    width: 380px;
+    padding: 40px 35px;
+    border-radius: 25px;
+}
+
+/* ============================= */
+/*        TABLET (768–1023px)    */
+/* ============================= */
+@media (max-width: 1023px) {
+
+    .login-wrapper {
+        padding: 0 30px;
+        background-position: top;
+        backdrop-filter: blur(4px);
+    }
+
+    .login-card {
+        width: 350px;
+        padding: 35px;
+        border-radius: 22px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .input-field input {
+        font-size: 13px;
+    }
+
+    .btn-login {
+        font-size: 15px;
+        padding: 12px;
+    }
+}
+
+/* ============================= */
+/*        MOBILE (≤767px)        */
+/* ============================= */
+@media (max-width: 767px) {
+    #hamburger-menu {
+    display: inline-block;
+  }
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #fff;
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+  }
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+  .navbar .navbar-nav a {
+    color: var(--bg);
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 2rem;
+  }
+  .navbar .navbar-nav a::after {
+    transform-origin: 0 0;
+  }
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.2);
+  }
+  .navbar .search-form{
+    width: 90%;
+    right: 2rem;
+  }
+
+    .login-wrapper {
+        padding: 0 20px;
+        background-position: center;
+    }
+
+    .login-card {
+        width: 100%;
+        max-width: 330px;
+        padding: 28px 25px;
+        border-radius: 18px;
+        box-shadow: 0 0 18px rgba(255, 215, 0, 0.25);
+    }
+
+    .login-title {
+        font-size: 26px;
+    }
+
+    .login-sub {
+        font-size: 13px;
+    }
+
+    .input-field {
+        margin-bottom: 16px;
+    }
+
+    .input-field input {
+        padding: 11px 15px 11px 40px;
+        font-size: 13px;
+        border-radius: 10px;
+    }
+
+    .btn-login {
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .signup-text {
+        font-size: 13px;
+    }
+}
+
+/* ============================= */
+/*  SMALL MOBILE (≤450px)        */
+/* ============================= */
+@media (max-width: 450px) {
+
+    .login-card {
+        max-width: 300px;
+        padding: 25px 22px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+
+    .input-field input {
+        font-size: 12px;
+    }
+
+    .btn-login {
+        font-size: 13px;
+    }
+}
